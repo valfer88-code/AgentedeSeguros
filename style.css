@@ -184,6 +184,39 @@ body {
 .service-card h3 { color: var(--primary); margin-bottom: 25px; font-size: 1.2rem; }
 .btn-detail { background-color: var(--secondary); color: white; border: none; padding: 12px 25px; border-radius: 8px; font-weight: bold; cursor: pointer; transition: 0.3s; }
 
+/* --- RESPONSIVE PARA FLECHAS Y TARJETAS --- */
+@media (max-width: 1024px) {
+  .steps-container {
+    flex-direction: column; /* Alinea todo hacia abajo */
+    gap: 20px;
+    padding: 40px 20px;
+  }
+
+  .step-card {
+    max-width: 100%; /* Las tarjetas ocupan el ancho disponible */
+    width: 90%;
+  }
+
+  /* Transformamos las flechas >>> en flechas que apuntan abajo VVV */
+  .step-arrow {
+    display: block !important; /* Forzamos que se vean */
+    transform: rotate(90deg); /* Las giramos 90 grados */
+    margin: 10px 0;
+    font-size: 1.5rem;
+    opacity: 0.5;
+  }
+}
+
+/* Ajuste fino para móviles muy pequeños */
+@media (max-width: 480px) {
+  .step-card {
+    padding: 30px 15px;
+  }
+  .icon-wrapper {
+    width: 90px;
+    height: 90px;
+  }
+}
 /* --- PARTNERS --- */
 /* --- SECCIÓN PARTNERS (Logos) --- */
 /* --- SECCIÓN PARTNERS (Logos XL) --- */
